@@ -17,12 +17,3 @@
 | Fine-tuning em 1% | Não executado nos resultados disponíveis |
 | Artigo | Versão com testes produzida separadamente; integrar versão final ou referência |
 | Slides e ensaios | Pendentes de confirmação |
-
-## Próximas ações
-
-1. Aplicar a atualização, conferir `git diff` e versionar relatórios extraídos, incluindo ResNet-50.
-2. Preencher no índice as localizações duráveis e versões dos backups que ainda estão desconhecidas.
-3. Integrar resultados de Ana Júlia e conferir amostras, classes, seleção e avaliador.
-4. Revisar interpretação, artigo, slides e ensaiar para 24/11.
-
-Não repetir treinamentos para regenerar figuras. Não ajustar configurações pelos resultados de teste. A ausência de arquivos OCTDL não prova que o experimento nunca ocorreu; impede tratá-lo como resultado comprovado neste repositório.
