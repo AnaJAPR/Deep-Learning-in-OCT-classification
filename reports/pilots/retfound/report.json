@@ -1,0 +1,12 @@
+{
+  "n": 256,
+  "batch": 8,
+  "seconds": 23.459318737999638,
+  "images_per_second": 10.912507854941612,
+  "estimated_full_extraction_hours_with_30pct": 0.7892319634024292,
+  "peak_allocated_gib": 1.1989936828613281,
+  "peak_reserved_gib": 1.220703125,
+  "dimension": 1024,
+  "resume_verified": true,
+  "alignment_verified": true
+}

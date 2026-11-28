@@ -93,6 +93,9 @@ python scripts/consolidar_custos_erros.py
 
 O primeiro script copia os relatórios de teste para as pastas canônicas, preserva originais e bloqueia conflitos. Requer os relatórios já extraídos ou seus ZIPs dentro de `reports/`. O segundo usa os relatórios organizados e históricos, sem treinar modelos.
 
-Resultados: DINOv3 congelado com 100% atinge macro-F1 0,9277 contra 0,9017 da ResNet-50. Em 10%, DINOv3 passa de 0,8870 para 0,9245 com ajuste parcial, ganho médio pareado de 3,75 p.p. Não há conclusão DINOv3 versus RETFound sem seus resultados.
+Resultados: DINOv3 congelado com 100% atinge macro-F1 0,9277 contra 0,9017 da ResNet-50. Em 10%, DINOv3 passa de 0,8870 para 0,9245 com ajuste parcial, ganho médio pareado de 3,75 p.p. 
 
 Consulte `reports/interpretation.md` e `docs/octdl_status.md`. A revisão nominal de Ana Júlia e a retomada do treinamento com otimizador permanecem sem comprovação documental. Recuperação para inferência já foi relatada na avaliação final.
+
+
+No experimento com modelos congelados, RETFound apresentou macro-F1 médio de teste superior ao DINOv3 nas cinco frações, com diferenças entre 0,28 e 1,58 ponto percentual. As diferenças são descritivas e não demonstram superioridade estatística.

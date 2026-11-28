@@ -27,3 +27,8 @@ Checkpoints incluem pesos treináveis, otimizador, scaler e estados aleatórios.
 ## Caminhos e reprodução
 
 Após organização, `run_path`, `metrics_path` e `predictions_path` do consolidado são relativos à raiz. `source_run_path` preserva a localização no backup. Não reescrever hashes nem os caminhos internos dos registros históricos de seleção. O script de organização faz cópias verificadas, sem apagar arquivos originais.
+
+
+
+
+RETFound MAE Nature OCT utiliza o token CLS após a normalização final do encoder, com 1.024 dimensões. As imagens são convertidas para RGB, redimensionadas integralmente para 224 × 224 por interpolação bicúbica e normalizadas com média e desvio-padrão ImageNet. Essa geometria difere do resize seguido de center crop da implementação original.
