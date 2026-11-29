@@ -120,3 +120,6 @@ python scripts/consolidar_custos_erros.py
 O primeiro script copia os relatórios de teste para as pastas canônicas, preserva originais e bloqueia conflitos. Requer os relatórios já extraídos ou seus ZIPs dentro de `reports/`. O segundo usa os relatórios organizados e históricos, sem treinar modelos.
 
 Consulte `reports/interpretation.md`, `reports/interpretation_ana.md` e `docs/octdl_status.md`. A retomada de um treino interrompido a partir de `last.pt` foi implementada, mas não exercitada. Os checkpoints selecionados foram recarregados e conferidos por hash na avaliação final.
+
+
+No experimento com modelos congelados, RETFound apresentou macro-F1 médio de teste superior ao DINOv3 nas cinco frações, com diferenças entre 0,28 e 1,58 ponto percentual. As diferenças são descritivas e não demonstram superioridade estatística.

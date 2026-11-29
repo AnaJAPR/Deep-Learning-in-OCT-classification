@@ -1,0 +1,21 @@
+{
+  "model": "retfound_mae_nature_oct_vitl16",
+  "adaptation": "linear_probe",
+  "manifest_sha256": "80d6eedc883410b47beeee6b1c72e72d69309ba38ac2595fc8f2590e6928103d",
+  "feature_id": "239ace7211c024df7a539978e91c4533d567faeeec4b6fe396369f92ca13544b",
+  "shared_code_hash": "bdd29e38926226ad3a69d4c07af629e5bdd3b6836b611657b38ab29e730c4831",
+  "train_fraction_pct": 100,
+  "subset_seed": 17,
+  "subset_ids_hash": "6a2eb7876f5af637db56b5fa091af9dae69af352085ee56b4747da1facdea210",
+  "n_train": 18260,
+  "C_grid": [
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "max_iter": 1000,
+  "selection_split": "val",
+  "test_used_for_selection": false
+}

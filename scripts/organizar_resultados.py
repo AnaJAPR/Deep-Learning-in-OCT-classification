@@ -1,6 +1,3 @@
-"""Execute na raiz do repositório: python scripts/organizar_resultados.py
-Copia relatórios sem apagar originais; bloqueia cópias conflitantes.
-"""
 from pathlib import Path
 import io,json,zipfile,hashlib,re
 import pandas as pd
