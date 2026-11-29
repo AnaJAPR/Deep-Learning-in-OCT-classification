@@ -1,28 +1,15 @@
-# Acompanhamento — 19/11/2026
+# Acompanhamento
 
-| Tarefa | Estado |
-|---|---|
-| Auditoria, seleção de dados e listas | Concluídas; aprovação de Paula registrada |
-| DINOv3 e ResNet-50 congelados | 26 seleções lineares e avaliações finais concluídas |
-| DINOv3 parcial em 10% | Seis candidatos; três selecionados e avaliados no teste |
-| Tabelas | 29 linhas de validação e 29 de teste, separadas |
-| Figuras | Curva, comparação pareada e 29 matrizes, PNG/PDF |
-| Verificação dos testes | Métricas e matrizes recalculadas das previsões na revisão do pacote de 19/11 |
-| Checkpoints para inferência | Recuperação relatada e avaliações finais disponíveis; pesos externos |
-| Retomada com otimizador | Não demonstrada nos registros revisados |
-| Custos e erros | Consolidados em reports/results/ e interpretados em reports/interpretation.md |
-| Revisão de Ana Júlia | Pendente de registro nominal real |
-| RETFound, ViT e CNN | Resultados não integrados neste pacote |
-| OCTDL | Sem artefatos comprobatórios; fora dos resultados desta entrega documental |
-| Fine-tuning em 1% | Não executado nos resultados disponíveis |
-| Artigo | Versão com testes produzida separadamente; integrar versão final ou referência |
-| Slides e ensaios | Pendentes de confirmação |
 
-## Próximas ações
-
-1. Aplicar a atualização, conferir `git diff` e versionar relatórios extraídos, incluindo ResNet-50.
-2. Preencher no índice as localizações duráveis e versões dos backups que ainda estão desconhecidas.
-3. Integrar resultados de Ana Júlia e conferir amostras, classes, seleção e avaliador.
-4. Revisar interpretação, artigo, slides e ensaiar para 24/11.
-
-Não repetir treinamentos para regenerar figuras. Não ajustar configurações pelos resultados de teste. A ausência de arquivos OCTDL não prova que o experimento nunca ocorreu; impede tratá-lo como resultado comprovado neste repositório.
+| Tarefa | Responsável | Estado |
+|---|---|---|
+| Auditoria, seleção de dados e listas | Paula | Manifesto de 23.850 imagens (`80d6eedc…103d`), listas aninhadas por semente |
+| Procedência dos dados e pré-treinamento | Ana Júlia | `docs/data_provenance.md`: dois grupos de aquisição, indício de Kermany no pré-treino do RETFound |
+| DINOv3 e ResNet-50 congelados | Paula | 26 seleções lineares e avaliações no teste |
+| DINOv3 ajuste parcial 10% | Paula | 6 candidatos, 3 selecionados e avaliados no teste |
+| RETFound OCT e ViT-L supervisionado congelados | Ana Júlia | 26 seleções lineares e avaliações no teste |
+| RETFound ajuste parcial 10% | Ana Júlia | 6 candidatos, 3 selecionados (3e-5) e avaliados no teste |
+| CNN do zero | Ana Júlia | 5 frações, semente 17; 10 candidatos, 5 avaliados no teste |
+| Verificação dos testes | Ambas | Métricas recalculadas a partir das previsões (Paula: 29; Ana: 34 de teste + validação) |
+| Consolidação dos cinco modelos | Ana Júlia | `scripts/analise_todos_modelos.py`: 63 avaliações, comparações pareadas, recall por classe, confusões, custos e 78 figuras |
+| Interpretação | Ambas | `reports/interpretation.md` (Paula) e `reports/interpretation_ana.md` (comparação completa) |

@@ -1,6 +1,6 @@
-# Estado da avaliação externa OCTDL — 19/11/2026
+# Estado da avaliação externa OCTDL
 
-O planejamento marca tarefas OCTDL como concluídas, mas o pacote de repositório revisado não contém evidências suficientes para verificá-las. OCTDL fica **fora dos resultados comprovados desta entrega documental**, até a integração dos artefatos. Não se afirma que nunca foi executado.
+A avaliação externa no OCTDL não tem artefatos neste repositório, nem da parte de Paula nem da de Ana Júlia (que não extraiu vetores do OCTDL). Ela fica **fora dos resultados desta entrega** e deve ser descrita como trabalho futuro. O roteiro abaixo vale para quem retomar a avaliação.
 
 ## Para incluir uma avaliação já realizada
 

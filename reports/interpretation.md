@@ -30,4 +30,4 @@ O ajuste reduz essas confusões, mas elas permanecem entre as mais frequentes. N
 
 Não somar a última linha à anterior. A extração reflete a chamada registrada em `complete.json`; a busca linear soma `seconds` dos candidatos; ajuste parcial soma treino, validação e checkpoint por época. Esses escopos diferem e não incluem necessariamente carregamento, transferências, avaliação final ou todas as sessões. Não representar a soma como tempo integral do projeto. Memória `peak_allocated_gib` é alocação PyTorch, não todo consumo da GPU.
 
-A comparação central com RETFound permanece pendente. Não há evidência documental OCTDL integrada. Relatar as limitações de pacientes, origem, pré-treinamento e ausência de teste externo.
+A comparação central com RETFound, ViT e CNN está em `interpretation_ana.md`. Não há avaliação OCTDL. Relatar as limitações de pacientes, origem, pré-treinamento e ausência de teste externo.

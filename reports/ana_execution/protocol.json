@@ -1,0 +1,48 @@
+{
+  "manifest_sha256": "80d6eedc883410b47beeee6b1c72e72d69309ba38ac2595fc8f2590e6928103d",
+  "code_hash": "47c4c2d59cdc67223b22927fe761045e18746728dbd5da3f34aca3e8ebae9b58",
+  "protocol_repo_commit": "2ad13e4b180b09d3b3c1962510707ceb72496b1a",
+  "retfound_commit": "42bae98869ec3b0691898670508230e985222b4d",
+  "class_order": [
+    "AMD",
+    "CNV",
+    "CSR",
+    "DME",
+    "DR",
+    "DRUSEN",
+    "MH",
+    "NORMAL"
+  ],
+  "reviewers": "Paula Eduarda de Lima",
+  "linear_C": [
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "linear_max_iter": 1000,
+  "primary_metric": "macro_f1",
+  "selection_split": "val",
+  "test_selection": false,
+  "standard_scaler_fit": "selected_train_only",
+  "retfound_global_pool": true,
+  "extraction_batch_fixed": 16,
+  "ft_lrs": [
+    1e-05,
+    3e-05
+  ],
+  "ft_epochs": 15,
+  "ft_patience": 5,
+  "ft_weight_decay": 0.01,
+  "ft_batch": 2,
+  "ft_accumulation": 8,
+  "limitations": [
+    "patient_separation_unverified",
+    "pretraining_independence_unverified",
+    "near_duplicates_not_excluded",
+    "architecture_pretraining_scale_objective_confounded",
+    "whole_image_resize_distorts_aspect_ratio",
+    "timm_version_differs_from_retfound_requirements"
+  ]
+}

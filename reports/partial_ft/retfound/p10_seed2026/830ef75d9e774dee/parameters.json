@@ -1,0 +1,32 @@
+{
+  "trainable": 25200648,
+  "total": 303309832,
+  "names": [
+    "backbone.blocks.22.norm1.weight",
+    "backbone.blocks.22.norm1.bias",
+    "backbone.blocks.22.attn.qkv.weight",
+    "backbone.blocks.22.attn.qkv.bias",
+    "backbone.blocks.22.attn.proj.weight",
+    "backbone.blocks.22.attn.proj.bias",
+    "backbone.blocks.22.norm2.weight",
+    "backbone.blocks.22.norm2.bias",
+    "backbone.blocks.22.mlp.fc1.weight",
+    "backbone.blocks.22.mlp.fc1.bias",
+    "backbone.blocks.22.mlp.fc2.weight",
+    "backbone.blocks.22.mlp.fc2.bias",
+    "backbone.blocks.23.norm1.weight",
+    "backbone.blocks.23.norm1.bias",
+    "backbone.blocks.23.attn.qkv.weight",
+    "backbone.blocks.23.attn.qkv.bias",
+    "backbone.blocks.23.attn.proj.weight",
+    "backbone.blocks.23.attn.proj.bias",
+    "backbone.blocks.23.norm2.weight",
+    "backbone.blocks.23.norm2.bias",
+    "backbone.blocks.23.mlp.fc1.weight",
+    "backbone.blocks.23.mlp.fc1.bias",
+    "backbone.blocks.23.mlp.fc2.weight",
+    "backbone.blocks.23.mlp.fc2.bias",
+    "head.weight",
+    "head.bias"
+  ]
+}

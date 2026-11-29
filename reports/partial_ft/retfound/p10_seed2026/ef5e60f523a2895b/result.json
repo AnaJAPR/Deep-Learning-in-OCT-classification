@@ -1,0 +1,8 @@
+{
+  "best_epoch": 15,
+  "validation_macro_f1": 0.9386902355362007,
+  "epochs_completed": 15,
+  "limit_reached": true,
+  "improved_at_limit": true,
+  "best_sha256": "f6d0780c111dac7a61c93d750a1dcc5e407ce413cf933ff63878ffa73e8e6ba4"
+}

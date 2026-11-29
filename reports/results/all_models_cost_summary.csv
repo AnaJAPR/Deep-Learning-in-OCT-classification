@@ -1,0 +1,12 @@
+model,stage,minutes,records,peak_allocated_gib
+dinov3,extraction_recorded_call,32.27118436455,1,
+dinov3,linear_search_fit,4.507880481116505,13,
+dinov3,partial_ft_candidate,157.8655226301668,6,1.5322604179382324
+resnet50,extraction_recorded_call,17.08588536873333,1,
+resnet50,linear_search_fit,8.151209589316727,13,
+retfound_mae_oct,extraction_recorded_call,20.468664183016664,1,1.2329750061035156
+retfound_mae_oct,linear_search_fit,5.54748707208333,13,
+retfound_mae_oct,partial_ft_candidate,144.44503602473324,6,1.525965690612793
+small_cnn_scratch,cnn_candidate,128.90476066995032,10,1.9389967918395996
+vit_large_supervised,extraction_recorded_call,6.814774969166664,1,1.2559852600097656
+vit_large_supervised,linear_search_fit,3.4323196500666655,13,

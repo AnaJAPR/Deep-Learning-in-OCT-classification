@@ -1,0 +1,81 @@
+{
+  "scope": "Arquivos grandes de Ana Júlia, mantidos fora do Git",
+  "kaggle_output_folder": "oct_models_ana/80d6eedc8834_47c4c2d5",
+  "kaggle_sources": [
+    {
+      "notebook": "anajuliaamaro/retfound-octembeddings",
+      "version": 2,
+      "content": "Parte 1: features RETFound e ViT, 26 lineares, ajuste parcial semente 17",
+      "status": "confirmado pela dupla"
+    },
+    {
+      "notebook": "anajuliaamaro/notebook8f1f98e2f1",
+      "version": null,
+      "content": "Parte 2: ajuste parcial sementes 42/2026, CNN 1–25%, teste",
+      "status": "preencher versão"
+    },
+    {
+      "notebook": "anajuliaamaro/notebook26a20dfff0",
+      "version": null,
+      "content": "Conclusão (CNN 100%) ou exportação dos arquivos leves; confirmar",
+      "status": "preencher"
+    }
+  ],
+  "recommended_durable_copy": "Criar Dataset privado no Kaggle a partir da saída final e registrar o nome aqui",
+  "durable_location": null,
+  "retfound_checkpoint": {
+    "repo": "YukunZhou/RETFound_mae_natureOCT",
+    "file": "RETFound_mae_natureOCT.pth",
+    "size_gb": 3.95,
+    "sha256": "e9ff7864f40334885062953cb3894739d9fff52aaeb22c8b4f47d92270068d18",
+    "note": "Baixado do Hugging Face com acesso aprovado; não redistribuir"
+  },
+  "embeddings": {
+    "retfound_mae_oct_f456669ac4cfadd4": {
+      "chunks": 94,
+      "config_sha256": "84f0c3994d7bbdf63cacabbe5d5fc083eea1aee988adf5183d695c4c6f1cddf7"
+    },
+    "vit_large_supervised_78a9631017cacd26": {
+      "chunks": 94,
+      "config_sha256": "0a1fd806c181922e191b62cf6d2de7c7edc0e506dfbce3873d69d8e99471fbd4"
+    }
+  },
+  "classifiers_joblib": 26,
+  "checkpoints_selected": [
+    {
+      "file": "cnn/p01_seed17/b27d3da62233a2d6/best.pt",
+      "sha256": "ad74c0ad885bd6698d5ecfa78a4766aa2c0603b8c497d13188111508a25f4155"
+    },
+    {
+      "file": "cnn/p05_seed17/90e247be0dd0f34f/best.pt",
+      "sha256": "eb42c15cc595aa32b7f9f13636e414a7655fe9d71b880e7a55b415c97c01009a"
+    },
+    {
+      "file": "cnn/p100_seed17/c9a518486e519423/best.pt",
+      "sha256": "e36fe35c7dc1ab77daf5a576f1d9ddb43f2edfef602b5b50e211db02f7ce575f"
+    },
+    {
+      "file": "cnn/p10_seed17/34337cae2738b50d/best.pt",
+      "sha256": "5c08f6966b4afc013aead1ce1e4cd8ae161697930f170827fbc4bf440e0096d8"
+    },
+    {
+      "file": "cnn/p25_seed17/3db32dd40a30d153/best.pt",
+      "sha256": "6d63ffa33c96f4d9b6019ba1e52f67fb52c1d02a3b00086e1e0aa666826878d8"
+    },
+    {
+      "file": "partial_ft/p10_seed17/9d9c7ab0b0cf35e1/best.pt",
+      "sha256": "20a26e45d000b4ba7bf09a1de8d2b26da3071736d086340afffef1a78843e01b"
+    },
+    {
+      "file": "partial_ft/p10_seed2026/830ef75d9e774dee/best.pt",
+      "sha256": "e3ab20865d869e038beb50ef8d8939131befd484b9cdb6771a5e55ac6a247ff6"
+    },
+    {
+      "file": "partial_ft/p10_seed42/529ddc59a573b9a7/best.pt",
+      "sha256": "8898b9abe6ffffc6431960503b26ebe4fc7be946798240a53ec78037f04c4e86"
+    }
+  ],
+  "checkpoints_all_count": 32,
+  "full_checksums": "reports/ana_execution/checksums.json",
+  "verification": "best.pt e classifier.joblib conferidos por SHA-256 antes da avaliação no teste; métricas recalculadas das previsões no repositório"
+}

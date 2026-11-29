@@ -1,0 +1,35 @@
+{
+  "identity": {
+    "timm_name": "vit_large_patch16_224.augreg_in21k_ft_in1k",
+    "hf_hub_id": "timm/vit_large_patch16_224.augreg_in21k_ft_in1k",
+    "timm_version": "1.0.30",
+    "feature": "CLS token after final norm (forward_head pre_logits)",
+    "weights_digest": "cc41ef8047afb900f59713dc77ba9caa99f852901692609a6246460577e61e11"
+  },
+  "preprocessing": {
+    "rgb": true,
+    "size": [
+      224,
+      224
+    ],
+    "resize": "PIL_BICUBIC_whole_image",
+    "crop": false,
+    "aspect_ratio_preserved": false,
+    "rescale": 0.00392156862745098,
+    "augmentations": false,
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "gpu": {
+    "name": "Tesla T4",
+    "total_gib": 14.56219482421875
+  }
+}

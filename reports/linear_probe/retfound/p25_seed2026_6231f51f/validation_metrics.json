@@ -1,0 +1,52 @@
+{
+  "n": 2793,
+  "class_order": [
+    "AMD",
+    "CNV",
+    "CSR",
+    "DME",
+    "DR",
+    "DRUSEN",
+    "MH",
+    "NORMAL"
+  ],
+  "macro_f1": 0.9286982769825919,
+  "accuracy": 0.9287504475474401,
+  "balanced_accuracy": 0.9285743610620807,
+  "balanced_accuracy_scope": "classes_present",
+  "recall_per_class": {
+    "AMD": 0.9971428571428571,
+    "CNV": 0.8731988472622478,
+    "CSR": 1.0,
+    "DME": 0.8681948424068768,
+    "DR": 0.9942857142857143,
+    "DRUSEN": 0.8132183908045977,
+    "MH": 0.9885714285714285,
+    "NORMAL": 0.8939828080229226
+  },
+  "support": {
+    "AMD": 350,
+    "CNV": 347,
+    "CSR": 350,
+    "DME": 349,
+    "DR": 350,
+    "DRUSEN": 348,
+    "MH": 350,
+    "NORMAL": 349
+  },
+  "auroc_per_class": {
+    "AMD": 1.0,
+    "CNV": 0.9920755170471816,
+    "CSR": 1.0,
+    "DME": 0.99305474139346,
+    "DR": 0.9998479621074791,
+    "DRUSEN": 0.9829748724819592,
+    "MH": 0.9998947429974856,
+    "NORMAL": 0.9895785949099368
+  },
+  "auroc_macro": 0.9946783038671877,
+  "auroc_macro_defined_classes": 0.9946783038671877,
+  "auroc_classes_defined": 8,
+  "balanced_support": false,
+  "accuracy_minus_balanced_accuracy": 0.00017608648535938354
+}

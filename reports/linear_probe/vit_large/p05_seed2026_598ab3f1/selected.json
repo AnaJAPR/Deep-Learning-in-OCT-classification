@@ -1,0 +1,7 @@
+{
+  "C": 0.1,
+  "validation_macro_f1": 0.8645457206638573,
+  "classifier_sha256": "8f4bd49f28808f36606473c85599013d179127cfc750b43f41447f3666a69d60",
+  "config_hash": "598ab3f1af415d48da662d8d5ffba1d03c9ca6c74e05d058c5dca98b726c8621",
+  "test_used_for_selection": false
+}

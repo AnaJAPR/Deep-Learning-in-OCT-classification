@@ -1,0 +1,139 @@
+{
+  "scope": "Ana Júlia: RETFound OCT e ViT-L supervisionado congelados, ajuste parcial RETFound em 10%, CNN do zero",
+  "source_protocol": "reports/ana_execution/protocol.json",
+  "manifest_sha256": "80d6eedc883410b47beeee6b1c72e72d69309ba38ac2595fc8f2590e6928103d",
+  "code_hash": "47c4c2d59cdc67223b22927fe761045e18746728dbd5da3f34aca3e8ebae9b58",
+  "protocol_repo_commit": "2ad13e4b180b09d3b3c1962510707ceb72496b1a",
+  "retfound_commit": "42bae98869ec3b0691898670508230e985222b4d",
+  "class_order": [
+    "AMD",
+    "CNV",
+    "CSR",
+    "DME",
+    "DR",
+    "DRUSEN",
+    "MH",
+    "NORMAL"
+  ],
+  "linear_C": [
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "linear_max_iter": 1000,
+  "primary_metric": "macro_f1",
+  "selection_split": "val",
+  "test_selection": false,
+  "standard_scaler_fit": "selected_train_only",
+  "extraction_batch_fixed": 16,
+  "ft_lrs": [
+    1e-05,
+    3e-05
+  ],
+  "ft_epochs": 15,
+  "ft_patience": 5,
+  "ft_weight_decay": 0.01,
+  "ft_batch": 2,
+  "ft_accumulation": 8,
+  "seeds": [
+    17,
+    42,
+    2026
+  ],
+  "models": {
+    "retfound_mae_oct": {
+      "weights": "YukunZhou/RETFound_mae_natureOCT/RETFound_mae_natureOCT.pth",
+      "checkpoint_sha256": "e9ff7864f40334885062953cb3894739d9fff52aaeb22c8b4f47d92270068d18",
+      "feature": "mean of patch tokens (no CLS) + fc_norm, official global_pool=True",
+      "global_pool": true,
+      "dimension": 1024,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "vit_large_supervised": {
+      "weights": "vit_large_patch16_224.augreg_in21k_ft_in1k",
+      "hf_hub_id": "timm/vit_large_patch16_224.augreg_in21k_ft_in1k",
+      "feature": "CLS token after final norm (forward_head pre_logits)",
+      "dimension": 1024,
+      "mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "std": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "small_cnn_scratch": {
+      "widths": [
+        32,
+        64,
+        128,
+        256
+      ],
+      "norm": "GroupNorm(8)",
+      "parameters": 1175272,
+      "pretrained": false
+    }
+  },
+  "preprocessing": {
+    "rgb": true,
+    "size": [
+      224,
+      224
+    ],
+    "resize": "PIL_BICUBIC_whole_image",
+    "crop": false,
+    "augmentations": false
+  },
+  "partial_ft": {
+    "percent": 10,
+    "trainable": "last_two_blocks_and_head_only",
+    "trainable_parameters": 25200648
+  },
+  "cnn": {
+    "percentages": [
+      1,
+      5,
+      10,
+      25,
+      100
+    ],
+    "seed": 17,
+    "lrs": [
+      0.0003,
+      0.001
+    ],
+    "epochs": 30,
+    "patience": 8,
+    "weight_decay": 0.0001,
+    "batch": 32,
+    "data_pipeline": "in_memory_uint8_cache_same_preprocessing"
+  },
+  "environment": "Kaggle, Tesla T4, Python 3.13, torch 2.11, timm 1.0.30 (ver reports/ana_execution/environment*.json)",
+  "limitations": [
+    "patient_separation_unverified",
+    "pretraining_independence_unverified",
+    "near_duplicates_not_excluded",
+    "architecture_pretraining_scale_objective_confounded",
+    "whole_image_resize_distorts_aspect_ratio",
+    "timm_version_differs_from_retfound_requirements",
+    "retfound_pretraining_may_include_kermany_oct",
+    "acquisition_shortcut_by_class_group",
+    "cnn_single_seed",
+    "pooling_differs_between_models"
+  ],
+  "reviewers": "não registrado"
+}

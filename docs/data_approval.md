@@ -21,3 +21,9 @@ Pacientes, independência do pré-treinamento e ausência de quase duplicatas n�
 O manifesto e seus bytes foram novamente conferidos: o SHA-256 acima permanece correto. Nenhuma nova aprovação de Ana Júlia é atribuída por esta atualização.
 
 **Revisão nominal de Ana Júlia: ainda não registrada.** Quando realizada, acrescentar data real, nome da revisora, hash conferido, listas utilizadas, verificações realizadas e decisão. Não preencher retroativamente nem alterar os registros históricos provisórios. A revisão conjunta deve confirmar o uso da mesma seleção nos modelos de ambas.
+
+## Uso da mesma seleção nos modelos de Ana Júlia
+
+Fato verificável nos registros, e não revisão nominal: as três sessões de Ana (`reports/ana_execution/protocol.json`) carregaram `reports/protocol/manifest_used.csv` com o SHA-256 acima. `verify_lists` conferiu as 17 listas pelos hashes do `registry.json`, as contagens 18.260/2.793/2.797, o aninhamento das frações e a ordem das classes. Os 34 resultados de teste de Ana usam os mesmos 2.797 IDs de teste do manifesto, conferidos ao recalcular as métricas.
+
+Não foi registrada uma revisão nominal separada. A consistência entre as duas partes está garantida pelos hashes e pela recomputação das métricas descrita acima.

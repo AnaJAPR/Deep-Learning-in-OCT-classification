@@ -1,0 +1,45 @@
+model,stage,run,seconds,peak_allocated_gib,source,scope,selected
+retfound_mae_oct,extraction_recorded_call,retfound_mae_oct,1228.119850981,1.2329750061035156,reports/embeddings/retfound/extraction_report.json,"new=94; reused=0; batch 16, T4",
+retfound_mae_oct,linear_search_fit,p01_seed17_723241de,2.415245434000326,,reports/linear_probe/retfound/p01_seed17_723241de/trials.json,5 candidatos; soma seconds,
+retfound_mae_oct,linear_search_fit,p01_seed2026_e1636f06,2.8296638410001833,,reports/linear_probe/retfound/p01_seed2026_e1636f06/trials.json,5 candidatos; soma seconds,
+retfound_mae_oct,linear_search_fit,p01_seed42_c4334749,2.348558826000044,,reports/linear_probe/retfound/p01_seed42_c4334749/trials.json,5 candidatos; soma seconds,
+retfound_mae_oct,linear_search_fit,p05_seed17_c42aa533,6.678978070999847,,reports/linear_probe/retfound/p05_seed17_c42aa533/trials.json,5 candidatos; soma seconds,
+retfound_mae_oct,linear_search_fit,p05_seed2026_463f7266,6.652500309000061,,reports/linear_probe/retfound/p05_seed2026_463f7266/trials.json,5 candidatos; soma seconds,
+retfound_mae_oct,linear_search_fit,p05_seed42_16f76a0c,6.9272749330002625,,reports/linear_probe/retfound/p05_seed42_16f76a0c/trials.json,5 candidatos; soma seconds,
+retfound_mae_oct,linear_search_fit,p100_seed17_94eb14ef,158.27026836799996,,reports/linear_probe/retfound/p100_seed17_94eb14ef/trials.json,5 candidatos; soma seconds,
+retfound_mae_oct,linear_search_fit,p10_seed17_6cc4e907,11.580547931000183,,reports/linear_probe/retfound/p10_seed17_6cc4e907/trials.json,5 candidatos; soma seconds,
+retfound_mae_oct,linear_search_fit,p10_seed2026_d41a1cf6,11.68416291299991,,reports/linear_probe/retfound/p10_seed2026_d41a1cf6/trials.json,5 candidatos; soma seconds,
+retfound_mae_oct,linear_search_fit,p10_seed42_4e30ddb2,11.522345017999669,,reports/linear_probe/retfound/p10_seed42_4e30ddb2/trials.json,5 candidatos; soma seconds,
+retfound_mae_oct,linear_search_fit,p25_seed17_bc20cac3,37.13897435199965,,reports/linear_probe/retfound/p25_seed17_bc20cac3/trials.json,5 candidatos; soma seconds,
+retfound_mae_oct,linear_search_fit,p25_seed2026_6231f51f,38.5395681089999,,reports/linear_probe/retfound/p25_seed2026_6231f51f/trials.json,5 candidatos; soma seconds,
+retfound_mae_oct,linear_search_fit,p25_seed42_31d3d59b,36.2611362199998,,reports/linear_probe/retfound/p25_seed42_31d3d59b/trials.json,5 candidatos; soma seconds,
+vit_large_supervised,extraction_recorded_call,vit_large_supervised,408.88649814999985,1.2559852600097656,reports/embeddings/vit_large/extraction_report.json,"new=94; reused=0; batch 16, T4",
+vit_large_supervised,linear_search_fit,p01_seed17_d204f435,1.361118274999626,,reports/linear_probe/vit_large/p01_seed17_d204f435/trials.json,5 candidatos; soma seconds,
+vit_large_supervised,linear_search_fit,p01_seed2026_04c7381f,1.3158037609996427,,reports/linear_probe/vit_large/p01_seed2026_04c7381f/trials.json,5 candidatos; soma seconds,
+vit_large_supervised,linear_search_fit,p01_seed42_48c9cc50,1.2331483060006576,,reports/linear_probe/vit_large/p01_seed42_48c9cc50/trials.json,5 candidatos; soma seconds,
+vit_large_supervised,linear_search_fit,p05_seed17_7e450f57,3.2548641289999978,,reports/linear_probe/vit_large/p05_seed17_7e450f57/trials.json,5 candidatos; soma seconds,
+vit_large_supervised,linear_search_fit,p05_seed2026_598ab3f1,4.124421713000174,,reports/linear_probe/vit_large/p05_seed2026_598ab3f1/trials.json,5 candidatos; soma seconds,
+vit_large_supervised,linear_search_fit,p05_seed42_ee7c0fba,3.691540797000016,,reports/linear_probe/vit_large/p05_seed42_ee7c0fba/trials.json,5 candidatos; soma seconds,
+vit_large_supervised,linear_search_fit,p100_seed17_f955d406,110.19643172000042,,reports/linear_probe/vit_large/p100_seed17_f955d406/trials.json,5 candidatos; soma seconds,
+vit_large_supervised,linear_search_fit,p10_seed17_53fd1d9e,7.166745615999844,,reports/linear_probe/vit_large/p10_seed17_53fd1d9e/trials.json,5 candidatos; soma seconds,
+vit_large_supervised,linear_search_fit,p10_seed2026_1a63094b,6.785206401999858,,reports/linear_probe/vit_large/p10_seed2026_1a63094b/trials.json,5 candidatos; soma seconds,
+vit_large_supervised,linear_search_fit,p10_seed42_850f0145,5.929604777999884,,reports/linear_probe/vit_large/p10_seed42_850f0145/trials.json,5 candidatos; soma seconds,
+vit_large_supervised,linear_search_fit,p25_seed17_000f0947,18.376624264999464,,reports/linear_probe/vit_large/p25_seed17_000f0947/trials.json,5 candidatos; soma seconds,
+vit_large_supervised,linear_search_fit,p25_seed2026_35635435,21.057588799000314,,reports/linear_probe/vit_large/p25_seed2026_35635435/trials.json,5 candidatos; soma seconds,
+vit_large_supervised,linear_search_fit,p25_seed42_8abe8aca,21.446080443000028,,reports/linear_probe/vit_large/p25_seed42_8abe8aca/trials.json,5 candidatos; soma seconds,
+retfound_mae_oct,partial_ft_candidate,partial_ft/retfound/p10_seed17/36093361114b0cd6,1347.4823779759981,1.524643898010254,reports/partial_ft/retfound/p10_seed17/36093361114b0cd6/history.json,15 épocas; treino+validação+checkpoint,False
+retfound_mae_oct,partial_ft_candidate,partial_ft/retfound/p10_seed17/9d9c7ab0b0cf35e1,1343.698838333999,1.525965690612793,reports/partial_ft/retfound/p10_seed17/9d9c7ab0b0cf35e1/history.json,15 épocas; treino+validação+checkpoint,True
+retfound_mae_oct,partial_ft_candidate,partial_ft/retfound/p10_seed2026/830ef75d9e774dee,1374.2746888269976,1.5258169174194336,reports/partial_ft/retfound/p10_seed2026/830ef75d9e774dee/history.json,15 épocas; treino+validação+checkpoint,True
+retfound_mae_oct,partial_ft_candidate,partial_ft/retfound/p10_seed2026/ef5e60f523a2895b,1504.6335034929994,1.5258169174194336,reports/partial_ft/retfound/p10_seed2026/ef5e60f523a2895b/history.json,15 épocas; treino+validação+checkpoint,False
+retfound_mae_oct,partial_ft_candidate,partial_ft/retfound/p10_seed42/529ddc59a573b9a7,1375.9117117259993,1.5258169174194336,reports/partial_ft/retfound/p10_seed42/529ddc59a573b9a7/history.json,15 épocas; treino+validação+checkpoint,True
+retfound_mae_oct,partial_ft_candidate,partial_ft/retfound/p10_seed42/84d35a4026ec30bd,1720.7010411280007,1.5252161026000977,reports/partial_ft/retfound/p10_seed42/84d35a4026ec30bd/history.json,15 épocas; treino+validação+checkpoint,False
+small_cnn_scratch,cnn_candidate,cnn/p01_seed17/8bdb8976e37623e3,181.65616418599984,1.9389967918395996,reports/cnn/p01_seed17/8bdb8976e37623e3/history.json,30 épocas; treino+validação+checkpoint,False
+small_cnn_scratch,cnn_candidate,cnn/p01_seed17/b27d3da62233a2d6,182.08008028499535,1.9389967918395996,reports/cnn/p01_seed17/b27d3da62233a2d6/history.json,30 épocas; treino+validação+checkpoint,True
+small_cnn_scratch,cnn_candidate,cnn/p05_seed17/007f314c3275b7a2,272.44408495499465,1.9389967918395996,reports/cnn/p05_seed17/007f314c3275b7a2/history.json,30 épocas; treino+validação+checkpoint,False
+small_cnn_scratch,cnn_candidate,cnn/p05_seed17/90e247be0dd0f34f,273.2809921700018,1.9389967918395996,reports/cnn/p05_seed17/90e247be0dd0f34f/history.json,30 épocas; treino+validação+checkpoint,True
+small_cnn_scratch,cnn_candidate,cnn/p100_seed17/c9a518486e519423,2507.7378848579997,1.9388747215270996,reports/cnn/p100_seed17/c9a518486e519423/history.json,30 épocas; treino+validação+checkpoint,True
+small_cnn_scratch,cnn_candidate,cnn/p100_seed17/d5c41f7d99123298,2086.2516046160026,1.9388747215270996,reports/cnn/p100_seed17/d5c41f7d99123298/history.json,25 épocas; treino+validação+checkpoint,False
+small_cnn_scratch,cnn_candidate,cnn/p10_seed17/0d86f9269736be25,385.46821815700787,1.9389967918395996,reports/cnn/p10_seed17/0d86f9269736be25/history.json,30 épocas; treino+validação+checkpoint,False
+small_cnn_scratch,cnn_candidate,cnn/p10_seed17/34337cae2738b50d,386.8101768240085,1.9389967918395996,reports/cnn/p10_seed17/34337cae2738b50d/history.json,30 épocas; treino+validação+checkpoint,True
+small_cnn_scratch,cnn_candidate,cnn/p25_seed17/3db32dd40a30d153,730.0192667160063,1.9389967918395996,reports/cnn/p25_seed17/3db32dd40a30d153/history.json,30 épocas; treino+validação+checkpoint,True
+small_cnn_scratch,cnn_candidate,cnn/p25_seed17/8ec5f760539eb54b,728.5371674300022,1.9389967918395996,reports/cnn/p25_seed17/8ec5f760539eb54b/history.json,30 épocas; treino+validação+checkpoint,False

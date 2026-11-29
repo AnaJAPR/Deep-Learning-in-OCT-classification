@@ -1,0 +1,32 @@
+{
+  "trainable": 1175272,
+  "total": 1175272,
+  "names": [
+    "features.0.weight",
+    "features.1.weight",
+    "features.1.bias",
+    "features.3.weight",
+    "features.4.weight",
+    "features.4.bias",
+    "features.7.weight",
+    "features.8.weight",
+    "features.8.bias",
+    "features.10.weight",
+    "features.11.weight",
+    "features.11.bias",
+    "features.14.weight",
+    "features.15.weight",
+    "features.15.bias",
+    "features.17.weight",
+    "features.18.weight",
+    "features.18.bias",
+    "features.21.weight",
+    "features.22.weight",
+    "features.22.bias",
+    "features.24.weight",
+    "features.25.weight",
+    "features.25.bias",
+    "head.weight",
+    "head.bias"
+  ]
+}

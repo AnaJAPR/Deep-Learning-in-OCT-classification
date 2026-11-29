@@ -1,0 +1,35 @@
+{
+  "manifest_sha256": "80d6eedc883410b47beeee6b1c72e72d69309ba38ac2595fc8f2590e6928103d",
+  "choices": [
+    {
+      "lr": 0.0003,
+      "run": "cnn/p01_seed17/b27d3da62233a2d6",
+      "best_epoch": 28,
+      "validation_macro_f1": 0.38675196067377915,
+      "epochs_completed": 30,
+      "limit_reached": true,
+      "improved_at_limit": false,
+      "best_sha256": "ad74c0ad885bd6698d5ecfa78a4766aa2c0603b8c497d13188111508a25f4155"
+    },
+    {
+      "lr": 0.001,
+      "run": "cnn/p01_seed17/8bdb8976e37623e3",
+      "best_epoch": 29,
+      "validation_macro_f1": 0.2875791044693048,
+      "epochs_completed": 30,
+      "limit_reached": true,
+      "improved_at_limit": false,
+      "best_sha256": "b728538e2762ee31c8d9192163d6af91c0187fc18fdcd39eec45771460f9c17d"
+    }
+  ],
+  "selected": {
+    "lr": 0.0003,
+    "run": "cnn/p01_seed17/b27d3da62233a2d6",
+    "best_epoch": 28,
+    "validation_macro_f1": 0.38675196067377915,
+    "epochs_completed": 30,
+    "limit_reached": true,
+    "improved_at_limit": false,
+    "best_sha256": "ad74c0ad885bd6698d5ecfa78a4766aa2c0603b8c497d13188111508a25f4155"
+  }
+}
